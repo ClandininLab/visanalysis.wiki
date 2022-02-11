@@ -1,5 +1,5 @@
 
-# Visanalysis Data GUI
+# Using the Data GUI
 The Data GUI can be used to explore your experiment file, examine metadata and stimulation parameters, and draw regions of interest (ROIs) on your imaging data to create ROI responses and attach them directly to the experiment file.
 
 ---
