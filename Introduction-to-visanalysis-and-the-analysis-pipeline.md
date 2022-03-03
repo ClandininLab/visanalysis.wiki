@@ -1,7 +1,7 @@
 ## Visprotocol / Visanalysis datafiles
 Visanalysis is based on .hdf5 data files produced by [visprotocol](https://github.com/ClandininLab/visprotocol) experiments
 
-The basic hierarchy of these data files is as follows can be seen using [HDFView](https://www.hdfgroup.org/downloads/hdfview/) or with the visanalysis DataGUI:
+The basic hierarchy of these data files can be seen using [HDFView](https://www.hdfgroup.org/downloads/hdfview/) or with the visanalysis DataGUI:
 
 <img width="180" alt="Screen Shot 2022-03-02 at 2 42 01 PM" src="https://user-images.githubusercontent.com/9029384/156462247-05acd408-67ab-4a0a-8abd-0421542daedb.png"> 
 
